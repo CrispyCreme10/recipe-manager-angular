@@ -1,0 +1,10 @@
+<p-button (click)="addEmptyRecipe()">Add Recipe</p-button>
+<div>
+  @for (recipe of recipes(); track $index) {
+    <div>
+      <span>{{ recipe.id }}</span>
+      <span>{{ recipe.name }}</span>
+      <p-button (click)="removeRecipe(recipe.id)">X</p-button>
+    </div>
+  }
+</div>
